@@ -2,7 +2,7 @@
 
 A planner built for a college student's whole academic year. It helps me plan my studying and my days: revision time spread across the days left before each exam, a daily to-do view, and a calendar. Attendance tracking is one supporting part of it.
 
-I'm a first-year Automobile Engineering student learning computer science by building real tools I'll use myself. This project is built step by step, one version at a time.
+I'm a Automobile Engineering student learning computer science by building real tools I'll use myself. This project is built step by step, one version at a time.
 
 > **Status:** early development. Currently working on **v0.1**.
 
