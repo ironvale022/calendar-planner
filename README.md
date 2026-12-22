@@ -18,7 +18,7 @@ I'm a first-year Automobile Engineering student learning computer science by bui
 
 ## Roadmap
 
-- [✓] **v0.1:** subjects, timetable and config saved in JSON files
+- [x] **v0.1:** subjects, timetable and config saved in JSON files
 - [ ] **v0.2:** daily planner (today view and tasks)
 - [ ] **v0.3:** exam dates, holidays and difficulty-weighted study plan
 - [ ] **v0.4:** attendance marking, percentage per subject and warning
